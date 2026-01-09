@@ -1,0 +1,230 @@
+
+{
+  "DonatePage": {
+    "supportTitle": "Dukung {username}!",
+    "supportDescription": "Hadiah Anda akan muncul di streaming. Terima kasih telah menjadi luar biasa!",
+    "amountLabel": "Pilih dukungan Anda (IDR)",
+    "amountPlaceholder": "Masukkan jumlah Anda",
+    "nameLabel": "Nama Anda",
+    "namePlaceholder": "Masukkan nama Anda",
+    "messageLabel": "Bagikan pesan seru!",
+    "messagePlaceholder": "Tunjukkan semangatmu!",
+    "paymentLabel": "Pilih Metode Pembayaran",
+    "termsLabel": "Saya setuju dengan",
+    "termsLink": "Syarat dan Ketentuan",
+    "submitButton": "Kirim hadiah Anda sebesar {amount}"
+  },
+  "PublicDonatePage": {
+    "title": "Anda mendukung {name}",
+    "description": "Donasi Anda akan muncul di streaming. Terima kasih!",
+    "amountLabel": "Pilih jumlah (IDR)",
+    "amountPlaceholder": "Atau masukkan jumlah khusus",
+    "nameLabel": "Nama Anda",
+    "namePlaceholder": "Masukkan nama Anda",
+    "messageLabel": "Pesan (Opsional)",
+    "messagePlaceholder": "Katakan sesuatu yang baik...",
+    "submitButton": "Dukung sebesar {amount}"
+  },
+  "LoginPage": {
+    "title": "Selamat <back>Datang!</back>",
+    "description": "Keseruan menanti! Masuk untuk mengelola streaming Anda dan merayakan penggemar Anda.",
+    "emailLabel": "Email",
+    "passwordLabel": "Kata Sandi",
+    "forgotPasswordLink": "Lupa kata sandi Anda?",
+    "hidePassword": "Sembunyikan kata sandi",
+    "showPassword": "Tampilkan kata sandi",
+    "loginButton": "Masuk",
+    "loginButtonLoading": "Sedang masuk...",
+    "orSeparator": "ATAU",
+    "googleLoginButton": "Masuk dengan Google",
+    "noAccount": {
+      "text": "Belum punya akun?",
+      "link": "Daftar"
+    },
+    "toast": {
+      "success": {
+        "title": "Berhasil Masuk!",
+        "description": "Selamat datang kembali! Anda sedang dialihkan ke dasbor Anda."
+      },
+      "error": {
+        "title": "Gagal Masuk",
+        "unknown": "Terjadi kesalahan yang tidak diketahui."
+      }
+    }
+  },
+  "RegisterPage": {
+    "title": "Buat <account>Akun</account>",
+    "description": "Bergabunglah dengan pesta dan mulailah menciptakan momen luar biasa bersama penggemar Anda!",
+    "nameLabel": "Nama Anda",
+    "namePlaceholder": "Nama Anda",
+    "emailLabel": "Email",
+    "passwordLabel": "Kata Sandi",
+    "hidePassword": "Sembunyikan kata sandi",
+    "showPassword": "Tampilkan kata sandi",
+    "submitButton": "Buat Akun",
+    "orSeparator": "ATAU",
+    "googleButton": "Daftar dengan Google",
+    "hasAccount": {
+      "text": "Sudah punya akun?",
+      "link": "Masuk"
+    }
+  },
+  "DashboardLayout": {
+    "userMenu": {
+      "open": "Buka menu pengguna",
+      "settings": "Pengaturan",
+      "support": "Dukungan",
+      "logout": "Keluar"
+    }
+  },
+  "DashboardPage": {
+    "welcome": "Selamat datang kembali, <name_span>{name}!</name_span>",
+    "description": "Berikut adalah ringkasan apa yang terjadi dengan streaming Anda.",
+    "nav": {
+      "widgets": "Kelola Widget",
+      "donations": "Lihat Donasi",
+      "payouts": "Kelola Pembayaran"
+    },
+    "stats": {
+      "revenue": {
+        "title": "Total Pendapatan",
+        "change": "+0,0% dari bulan lalu"
+      },
+      "supporters": {
+        "title": "Total Pendukung",
+        "change": "Belum ada pendukung baru"
+      },
+      "goal": {
+        "title": "Target Donasi",
+        "value": "Belum diatur",
+        "change": "Atur target untuk menarik penggemar!"
+      }
+    },
+    "activity": {
+      "title": "Aktivitas Terbaru",
+      "description": "Catatan donasi terbaru dan interaksi pendukung Anda.",
+      "viewAll": "Lihat Semua",
+      "loading": "Memuat aktivitas terbaru...",
+      "error": {
+        "title": "Gagal memuat aktivitas",
+        "unknown": "Terjadi kesalahan yang tidak diketahui"
+      },
+      "donationText": "<name_b>{name}</name_b> baru saja berdonasi <amount_strong>{amount}</amount_strong>",
+      "noActivity": {
+        "title": "Tidak ada aktivitas terbaru untuk ditampilkan.",
+        "description": "Donasi akan muncul di sini saat masuk."
+      }
+    },
+    "topSupporters": {
+      "title": "Pendukung Teratas",
+      "description": "Penggemar paling dermawan Anda bulan ini.",
+      "error": "Tidak dapat memuat pendukung",
+      "noSupporters": {
+        "title": "Belum ada pendukung.",
+        "description": "Penggemar teratas Anda akan muncul di sini."
+      }
+    }
+  },
+  "DonationsPage": {
+    "backToDashboard": "Kembali ke Dasbor",
+    "title": "Donasi",
+    "description": "Lihat riwayat pendukung Anda dan kelola pembayaran.",
+    "earningsOverview": {
+      "title": "Ringkasan Pendapatan",
+      "description": "Grafik total donasi Anda selama periode yang dipilih."
+    },
+    "pickDateRange": "Pilih rentang tanggal",
+    "total": "Total",
+    "history": {
+      "title": "Riwayat Donasi",
+      "description": "Catatan semua donasi yang telah Anda terima dalam periode yang dipilih."
+    },
+    "loadingHistory": "Memuat riwayat donasi Anda...",
+    "loadError": {
+      "title": "Gagal memuat donasi",
+      "unknown": "Terjadi kesalahan yang tidak diketahui"
+    },
+    "table": {
+      "date": "Tanggal",
+      "from": "Dari",
+      "amount": "Jumlah",
+      "message": "Pesan"
+    },
+    "noDonationsFound": "Tidak ada donasi yang ditemukan untuk rentang tanggal yang dipilih."
+  },
+  "LandingPage": {
+    "Header": {
+      "howItWorks": "Cara Kerja",
+      "features": "Fitur",
+      "faq": "FAQ",
+      "login": "Masuk",
+      "getStarted": "Mulai",
+      "openMenu": "Buka menu",
+      "closeMenu": "Tutup menu"
+    },
+    "Hero": {
+      "announcement": "🎉 Memperkenalkan fitur baru untuk membantu Anda berkembang",
+      "title": "Dukung <creativity>Kreativitas</creativity> Anda, Tetap <connected>Terhubung</connected> Melalui <donations>Donasi</donations>",
+      "description": "Platform donasi interaktif untuk streamer, dengan notifikasi real-time dan pengalaman yang menyenangkan.",
+      "getStarted": "Mulai Sekarang",
+      "badges": {
+        "noFees": "Tanpa biaya penyiapan",
+        "setup": "Penyiapan 5 menit",
+        "safe": "Aman & terpercaya"
+      }
+    },
+    "Payments": {
+      "subtitle": "Opsi Pembayaran Ganda",
+      "title": "Pembayaran Fleksibel untuk Semua Orang"
+    },
+    "HowItWorks": {
+      "subtitle": "Cara Kerjanya",
+      "title": "Mulai dalam 3 Langkah Mudah",
+      "step1": {
+        "title": "Daftar",
+        "description": "Buat akun Sesen Anda hanya dengan beberapa klik. Gratis dan mudah."
+      },
+      "step2": {
+        "title": "Bagikan tautan donasi Anda",
+        "description": "Dapatkan tautan unik Anda dan bagikan dengan audiens Anda di platform apa pun."
+      },
+      "step3": {
+        "title": "Terima dukungan & tampilkan notifikasi",
+        "description": "Dapatkan notifikasi real-time di streaming Anda setiap kali penonton mendukung Anda."
+      }
+    },
+    "Features": {
+      "subtitle": "Mengapa Sesen?",
+      "title": "Semua yang Anda Butuhkan untuk Sukses",
+      "realtime": {
+        "title": "Notifikasi Real-time",
+        "description": "Libatkan audiens Anda dengan notifikasi donasi instan di layar."
+      },
+      "easy": {
+        "title": "Mudah Digunakan",
+        "description": "Siapkan dalam beberapa menit dengan dasbor yang sederhana dan intuitif."
+      },
+      "seamless": {
+        "title": "Integrasi Mulus",
+        "description": "Bekerja dengan sempurna dengan OBS, Streamlabs, dan perangkat lunak streaming lainnya."
+      }
+    },
+    "FAQ": {
+      "title": "Pertanyaan yang Sering Diajukan",
+      "description": "Punya pertanyaan? Kami punya jawabannya.",
+      "q1": "Apakah Sesen gratis untuk digunakan?",
+      "a1": "Ya, Sesen sepenuhnya gratis untuk digunakan oleh para streamer. Kami hanya mengambil sedikit biaya platform dari donasi yang Anda terima, yang membantu kami memelihara dan meningkatkan layanan.",
+      "q2": "Metode pembayaran apa saja yang didukung?",
+      "a2": "Kami mendukung berbagai metode pembayaran lokal, termasuk e-wallet utama seperti GoPay, OVO, Dana, dan LinkAja, serta QRIS untuk transfer bank.",
+      "q3": "Bagaimana cara mengintegrasikan Sesen dengan perangkat lunak streaming saya?",
+      "a3": "Sangat mudah! Setelah mendaftar, Anda akan mendapatkan URL sumber browser yang unik. Cukup tambahkan URL ini sebagai sumber browser baru di OBS, Streamlabs, atau perangkat lunak lain yang Anda gunakan.",
+      "q4": "Dapatkah saya menyesuaikan notifikasi donasi?",
+      "a4": "Tentu saja! Anda dapat menyesuaikan warna, font, suara, dan animasi notifikasi Anda agar cocok dengan branding dan gaya streaming Anda."
+    },
+    "CTA": {
+      "title": "Siap Meningkatkan Streaming Anda?",
+      "description": "Bergabunglah dengan Sesen hari ini dan mulailah membuat konten yang lebih interaktif dan menarik bagi audiens Anda. Gratis untuk memulai.",
+      "button": "Daftar Gratis"
+    }
+  }
+}

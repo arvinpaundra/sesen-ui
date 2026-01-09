@@ -1,0 +1,230 @@
+
+{
+  "DonatePage": {
+    "supportTitle": "Support {username}!",
+    "supportDescription": "Your gift will pop up on stream. Thank you for being awesome!",
+    "amountLabel": "Choose your support (IDR)",
+    "amountPlaceholder": "Enter your amount",
+    "nameLabel": "Your Name",
+    "namePlaceholder": "Enter your name",
+    "messageLabel": "Share a fun message!",
+    "messagePlaceholder": "Let your hype show!",
+    "paymentLabel": "Select Payment Method",
+    "termsLabel": "I agree to the",
+    "termsLink": "Terms and Conditions",
+    "submitButton": "Send your gift of {amount}"
+  },
+  "PublicDonatePage": {
+    "title": "You are supporting {name}",
+    "description": "Your donation will appear on the stream. Thank you!",
+    "amountLabel": "Choose an amount (IDR)",
+    "amountPlaceholder": "Or enter custom amount",
+    "nameLabel": "Your Name",
+    "namePlaceholder": "Enter your name",
+    "messageLabel": "Message (Optional)",
+    "messagePlaceholder": "Say something nice...",
+    "submitButton": "Support for {amount}"
+  },
+  "LoginPage": {
+    "title": "Welcome <back>Back!</back>",
+    "description": "The fun awaits! Sign in to manage your stream and celebrate your fans.",
+    "emailLabel": "Email",
+    "passwordLabel": "Password",
+    "forgotPasswordLink": "Forgot your password?",
+    "hidePassword": "Hide password",
+    "showPassword": "Show password",
+    "loginButton": "Login",
+    "loginButtonLoading": "Logging in...",
+    "orSeparator": "OR",
+    "googleLoginButton": "Login with Google",
+    "noAccount": {
+      "text": "Don't have an account?",
+      "link": "Sign up"
+    },
+    "toast": {
+      "success": {
+        "title": "Login Successful!",
+        "description": "Welcome back! You're being redirected to your dashboard."
+      },
+      "error": {
+        "title": "Login Failed",
+        "unknown": "An unknown error occurred."
+      }
+    }
+  },
+  "RegisterPage": {
+    "title": "Create an <account>Account</account>",
+    "description": "Join the party and start creating amazing moments with your fans!",
+    "nameLabel": "Your name",
+    "namePlaceholder": "Your name",
+    "emailLabel": "Email",
+    "passwordLabel": "Password",
+    "hidePassword": "Hide password",
+    "showPassword": "Show password",
+    "submitButton": "Create Account",
+    "orSeparator": "OR",
+    "googleButton": "Sign up with Google",
+    "hasAccount": {
+      "text": "Already have an account?",
+      "link": "Log in"
+    }
+  },
+  "DashboardLayout": {
+    "userMenu": {
+      "open": "Open user menu",
+      "settings": "Settings",
+      "support": "Support",
+      "logout": "Logout"
+    }
+  },
+  "DashboardPage": {
+    "welcome": "Welcome back, <name_span>{name}!</name_span>",
+    "description": "Here's a look at what's happening with your stream.",
+    "nav": {
+      "widgets": "Manage Widgets",
+      "donations": "View Donations",
+      "payouts": "Manage Payouts"
+    },
+    "stats": {
+      "revenue": {
+        "title": "Total Revenue",
+        "change": "+0.0% from last month"
+      },
+      "supporters": {
+        "title": "Total Supporters",
+        "change": "No new supporters yet"
+      },
+      "goal": {
+        "title": "Donation Goal",
+        "value": "Not set",
+        "change": "Set a goal to engage fans!"
+      }
+    },
+    "activity": {
+      "title": "Recent Activity",
+      "description": "A log of your recent donations and supporter interactions.",
+      "viewAll": "View All",
+      "loading": "Loading recent activity...",
+      "error": {
+        "title": "Failed to load activity",
+        "unknown": "An unknown error occurred"
+      },
+      "donationText": "<name_b>{name}</name_b> just donated <amount_strong>{amount}</amount_strong>",
+      "noActivity": {
+        "title": "No recent activity to show.",
+        "description": "Donations will appear here as they come in."
+      }
+    },
+    "topSupporters": {
+      "title": "Top Supporters",
+      "description": "Your most generous fans this month.",
+      "error": "Could not load supporters",
+      "noSupporters": {
+        "title": "No supporters yet.",
+        "description": "Your top fans will appear here."
+      }
+    }
+  },
+  "DonationsPage": {
+    "backToDashboard": "Back to Dashboard",
+    "title": "Donations",
+    "description": "View your supporter history and manage payouts.",
+    "earningsOverview": {
+      "title": "Earnings Overview",
+      "description": "A chart of your total donations over the selected period."
+    },
+    "pickDateRange": "Pick a date range",
+    "total": "Total",
+    "history": {
+      "title": "Donation History",
+      "description": "A log of all donations you have received in the selected period."
+    },
+    "loadingHistory": "Loading your donation history...",
+    "loadError": {
+      "title": "Failed to load donations",
+      "unknown": "An unknown error occurred"
+    },
+    "table": {
+      "date": "Date",
+      "from": "From",
+      "amount": "Amount",
+      "message": "Message"
+    },
+    "noDonationsFound": "No donations found for the selected date range."
+  },
+  "LandingPage": {
+    "Header": {
+      "howItWorks": "How It Works",
+      "features": "Features",
+      "faq": "FAQ",
+      "login": "Log In",
+      "getStarted": "Get Started",
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu"
+    },
+    "Hero": {
+      "announcement": "🎉 Introducing new features to help you grow",
+      "title": "Support Your <creativity>Creativity</creativity>, Stay <connected>Connected</connected> Through <donations>Donations</donations>",
+      "description": "An interactive donation platform for streamers, with real-time notifications and a fun experience.",
+      "getStarted": "Get Started Now",
+      "badges": {
+        "noFees": "No setup fees",
+        "setup": "5-minute setup",
+        "safe": "Safe & trusted"
+      }
+    },
+    "Payments": {
+      "subtitle": "Multiple Payment Options",
+      "title": "Flexible Payments for Everyone"
+    },
+    "HowItWorks": {
+      "subtitle": "How It Works",
+      "title": "Get Started in 3 Easy Steps",
+      "step1": {
+        "title": "Sign up",
+        "description": "Create your Sesen account in just a few clicks. It’s free and easy."
+      },
+      "step2": {
+        "title": "Share your donation link",
+        "description": "Get your unique link and share it with your audience on any platform."
+      },
+      "step3": {
+        "title": "Receive support & show alerts",
+        "description": "Get real-time alerts on your stream whenever a viewer supports you."
+      }
+    },
+    "Features": {
+      "subtitle": "Why Sesen?",
+      "title": "Everything You Need to Succeed",
+      "realtime": {
+        "title": "Real-time Alerts",
+        "description": "Engage your audience with instant, on-screen donation notifications."
+      },
+      "easy": {
+        "title": "Easy to Use",
+        "description": "Get set up in minutes with a simple and intuitive dashboard."
+      },
+      "seamless": {
+        "title": "Seamless Integration",
+        "description": "Works flawlessly with OBS, Streamlabs, and other streaming software."
+      }
+    },
+    "FAQ": {
+      "title": "Frequently Asked Questions",
+      "description": "Have questions? We've got answers.",
+      "q1": "Is Sesen free to use?",
+      "a1": "Yes, Sesen is completely free for streamers to use. We only take a small platform fee from the donations you receive, which helps us maintain and improve the service.",
+      "q2": "What payment methods are supported?",
+      "a2": "We support a wide range of local payment methods, including major e-wallets like GoPay, OVO, Dana, and LinkAja, as well as QRIS for bank transfers.",
+      "q3": "How do I integrate Sesen with my streaming software?",
+      "a3": "It's simple! After signing up, you will get a unique browser source URL. Just add this URL as a new browser source in OBS, Streamlabs, or any other software you use.",
+      "q4": "Can I customize the donation alerts?",
+      "a4": "Absolutely! You can customize the colors, fonts, sounds, and animations of your alerts to perfectly match your stream's branding and style."
+    },
+    "CTA": {
+      "title": "Ready to Elevate Your Stream?",
+      "description": "Join Sesen today and start creating more interactive and engaging content for your audience. It's free to get started.",
+      "button": "Sign Up for Free"
+    }
+  }
+}
